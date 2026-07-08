@@ -1,0 +1,7 @@
+﻿  rock paper scissors shoot.cpp
+C:\Users\AnaniFamily\source\repos\rock paper scissors shoot\rock paper scissors shoot\rock paper scissors shoot.cpp(56,1): warning C4715: 'convert': not all control paths return a value
+C:\Users\AnaniFamily\source\repos\rock paper scissors shoot\rock paper scissors shoot\rock paper scissors shoot.cpp(127,1): warning C4715: 'winnerprinter': not all control paths return a value
+C:\Users\AnaniFamily\source\repos\rock paper scissors shoot\rock paper scissors shoot\rock paper scissors shoot.cpp(88,1): warning C4715: 'winnerofround': not all control paths return a value
+C:\Users\AnaniFamily\source\repos\rock paper scissors shoot\rock paper scissors shoot\rock paper scissors shoot.cpp(100,1): warning C4715: 'choiceprinter': not all control paths return a value
+C:\Users\AnaniFamily\source\repos\rock paper scissors shoot\rock paper scissors shoot\rock paper scissors shoot.cpp(159,1): warning C4715: 'finalwinner': not all control paths return a value
+  rock paper scissors shoot.vcxproj -> C:\Users\AnaniFamily\source\repos\rock paper scissors shoot\x64\Debug\rock paper scissors shoot.exe

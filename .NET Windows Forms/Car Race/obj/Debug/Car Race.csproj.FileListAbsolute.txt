@@ -1,0 +1,16 @@
+C:\Users\AnaniFamily\source\repos\Car Race\bin\Debug\Car Race.exe.config
+C:\Users\AnaniFamily\source\repos\Car Race\bin\Debug\Car Race.exe
+C:\Users\AnaniFamily\source\repos\Car Race\bin\Debug\Car Race.pdb
+C:\Users\AnaniFamily\source\repos\Car Race\bin\Debug\Guna.UI2.dll
+C:\Users\AnaniFamily\source\repos\Car Race\obj\Debug\Car Race.csproj.AssemblyReference.cache
+C:\Users\AnaniFamily\source\repos\Car Race\obj\Debug\Car_Race.Form1.resources
+C:\Users\AnaniFamily\source\repos\Car Race\obj\Debug\Car_Race.Properties.Resources.resources
+C:\Users\AnaniFamily\source\repos\Car Race\obj\Debug\Car Race.csproj.GenerateResource.cache
+C:\Users\AnaniFamily\source\repos\Car Race\obj\Debug\Car Race.csproj.CoreCompileInputs.cache
+C:\Users\AnaniFamily\source\repos\Car Race\obj\Debug\Car Race.csproj.Up2Date
+C:\Users\AnaniFamily\source\repos\Car Race\obj\Debug\Car Race.exe
+C:\Users\AnaniFamily\source\repos\Car Race\obj\Debug\Car Race.pdb
+C:\Users\AnaniFamily\source\repos\Car Race\bin\Debug\Car Race.exe.manifest
+C:\Users\AnaniFamily\source\repos\Car Race\bin\Debug\Car Race.application
+C:\Users\AnaniFamily\source\repos\Car Race\obj\Debug\Car Race.exe.manifest
+C:\Users\AnaniFamily\source\repos\Car Race\obj\Debug\Car Race.application

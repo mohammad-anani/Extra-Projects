@@ -1,0 +1,11 @@
+A- Download 'wxWidgets-3.3.1' and 'mysql-connector-c++-9.5.0-winx64' and place them in C:\ (or any other path,but all the project considers C:\. so if the path changes, you will need to change many configurations)
+
+B-for wxWidget folder,find Buil folder and open the latest visual studio solution found then build it.
+
+C- Run the queries 'Create' and 'Insert' script present in the folder
+
+D-Edit the database config in 'Settings.cpp', based on your server
+
+E-Files are organized in Visual Studio Filters and not in normal folders,so for better experience,open the solution of each project in Visual Studio
+
+F- The Core project is a library so it will not start. Instead, start the app from the GUI application.

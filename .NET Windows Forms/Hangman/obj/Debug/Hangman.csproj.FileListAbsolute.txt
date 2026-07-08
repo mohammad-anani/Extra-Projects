@@ -1,0 +1,15 @@
+C:\Users\AnaniFamily\source\repos\Hangman\bin\Debug\Hangman.exe.config
+C:\Users\AnaniFamily\source\repos\Hangman\bin\Debug\Hangman.exe
+C:\Users\AnaniFamily\source\repos\Hangman\bin\Debug\Hangman.pdb
+C:\Users\AnaniFamily\source\repos\Hangman\obj\Debug\Hangman.csproj.AssemblyReference.cache
+C:\Users\AnaniFamily\source\repos\Hangman\obj\Debug\Hangman.Form1.resources
+C:\Users\AnaniFamily\source\repos\Hangman\obj\Debug\Hangman.Properties.Resources.resources
+C:\Users\AnaniFamily\source\repos\Hangman\obj\Debug\Hangman.csproj.GenerateResource.cache
+C:\Users\AnaniFamily\source\repos\Hangman\obj\Debug\Hangman.csproj.CoreCompileInputs.cache
+C:\Users\AnaniFamily\source\repos\Hangman\obj\Debug\Hangman.exe
+C:\Users\AnaniFamily\source\repos\Hangman\obj\Debug\Hangman.pdb
+C:\Users\AnaniFamily\source\repos\Hangman\bin\Debug\Hangman.exe.manifest
+C:\Users\AnaniFamily\source\repos\Hangman\bin\Debug\Hangman.application
+C:\Users\AnaniFamily\source\repos\Hangman\obj\Debug\Hangman.exe.manifest
+C:\Users\AnaniFamily\source\repos\Hangman\obj\Debug\Hangman.application
+C:\Users\AnaniFamily\source\repos\Hangman\obj\Debug\Hangman.exe.config

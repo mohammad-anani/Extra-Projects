@@ -1,0 +1,2 @@
+﻿  math game.cpp
+C:\Users\AnaniFamily\source\repos\math game\math game\math game.cpp(6,42): error C2365: 'div': redefinition; previous definition was 'function'
