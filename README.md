@@ -22,9 +22,9 @@ While these projects do not represent my current professional skillset or primar
 │   ├── rock paper scissors shoot
 │   └── tic tac toe
 └── University Projects/      # Academic coursework and full systems
-    ├── Car Rental System - Programming 3 Project
+    ├── Car Rental System - JavaFX Project
     ├── FitTrack - Web Development 1 Project
     ├── House Modeler - Theory of Computation Project
-    ├── Library Management System - Programming 2 Project
+    ├── Library Management System - Java Project
     └── Student Evaluation System - Data Structure Project
 ```
