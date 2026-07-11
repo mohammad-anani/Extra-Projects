@@ -1,0 +1,156 @@
+{
+  "workouts": [
+    {
+      "id": "1",
+      "userId": 1,
+      "name": "Heavy Lifting",
+      "type": "Strength",
+      "date": "2026-04-07",
+      "duration": 60,
+      "calories": 500
+    },
+    {
+      "id": "2",
+      "userId": 1,
+      "name": "Morning Run",
+      "type": "Cardio",
+      "date": "2026-04-08",
+      "duration": 45,
+      "calories": 500
+    },
+    {
+      "id": "3",
+      "userId": 1,
+      "name": "Power Yoga",
+      "type": "Yoga",
+      "date": "2026-04-10",
+      "duration": 60,
+      "calories": 300
+    },
+    {
+      "id": "4",
+      "userId": 1,
+      "name": "Deadlifts",
+      "type": "Strength",
+      "date": "2026-04-12",
+      "duration": 90,
+      "calories": 700
+    },
+    {
+      "id": "5",
+      "userId": 1,
+      "name": "Evening Jog",
+      "type": "Cardio",
+      "date": "2026-04-14",
+      "duration": 30,
+      "calories": 300
+    },
+    {
+      "id": "6",
+      "userId": 1,
+      "name": "Sun Salutation",
+      "type": "Yoga",
+      "date": "2026-04-15",
+      "duration": 40,
+      "calories": 200
+    },
+    {
+      "id": "7",
+      "userId": 1,
+      "name": "Leg Day",
+      "type": "Strength",
+      "date": "2026-04-17",
+      "duration": 60,
+      "calories": 450
+    },
+    {
+      "id": "8",
+      "userId": 1,
+      "name": "Cycling",
+      "type": "Cardio",
+      "date": "2026-04-19",
+      "duration": 50,
+      "calories": 400
+    },
+    {
+      "id": "9",
+      "userId": 1,
+      "name": "Quick Cardio",
+      "type": "Cardio",
+      "date": "2026-04-21",
+      "duration": 20,
+      "calories": 250
+    },
+    {
+      "id": "10",
+      "userId": 1,
+      "name": "Yoga Stretch",
+      "type": "Yoga",
+      "date": "2026-04-24",
+      "duration": 30,
+      "calories": 150
+    },
+    {
+      "id": "11",
+      "userId": 1,
+      "name": "Bench Press",
+      "type": "Strength",
+      "date": "2026-04-28",
+      "duration": 60,
+      "calories": 550
+    },
+    {
+      "id": "12",
+      "userId": 1,
+      "name": "HIIT Run",
+      "type": "Cardio",
+      "date": "2026-04-29",
+      "duration": 40,
+      "calories": 600
+    },
+    {
+      "id": "13",
+      "userId": 1,
+      "name": "Ashtanga",
+      "type": "Yoga",
+      "date": "2026-05-01",
+      "duration": 60,
+      "calories": 500
+    },
+    {
+      "id": "14",
+      "userId": 1,
+      "name": "Core Work",
+      "type": "Strength",
+      "date": "2026-05-02",
+      "duration": 30,
+      "calories": 250
+    },
+    {
+      "id": "15",
+      "userId": 1,
+      "name": "Pushups",
+      "type": "Strength",
+      "date": "2026-05-12",
+      "duration": 10,
+      "calories": 50
+    }
+  ],
+  "types": [
+    {
+      "id": "1",
+      "name": "Strength"
+    },
+    {
+      "id": "2",
+      "name": "Cardio"
+    },
+    {
+      "id": "3",
+      "name": "Yoga"
+    }
+  ],
+  "tableSequences": {
+    "workouts": 15
+  }
+}
