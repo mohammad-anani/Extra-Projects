@@ -27,4 +27,7 @@ While these projects do not represent my current professional skillset or primar
     ├── House Modeler - Theory of Computation Project
     ├── Library Management System - Java Project
     └── Student Evaluation System - Data Structure Project
+    └── Internship Board - Laravel Project
+    └── Campus Go - Mobile Development Project
+
 ```
