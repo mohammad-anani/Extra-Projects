@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "campus-go",
+    "slug": "campus-go",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE"
+      }
+    },
+    "web": {
+      "favicon": "./assets/logo.png",
+      "backgroundColor": "#E6F4FE"
+    },
+    "plugins": ["expo-status-bar"]
+  }
+}

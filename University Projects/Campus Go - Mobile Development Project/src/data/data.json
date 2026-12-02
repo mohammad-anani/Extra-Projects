@@ -1,0 +1,694 @@
+{
+  "stores": [
+    {
+      "id": "1",
+      "name": "Cafeteria",
+      "category": "Restaurant",
+      "averagePreparationTime": 15,
+      "openFrom": "08:00",
+      "openTo": "23:00",
+      "logoPath": "cafeteria.png"
+    },
+    {
+      "id": "2",
+      "name": "Coffee Corner",
+      "category": "Coffee Shop",
+      "averagePreparationTime": 7,
+      "openFrom": "07:30",
+      "openTo": "20:00",
+      "logoPath": "coffee-corner.png"
+    },
+    {
+      "id": "3",
+      "name": "Bookstore",
+      "category": "Library",
+      "averagePreparationTime": 5,
+      "openFrom": "12:30",
+      "openTo": "16:30",
+      "logoPath": "bookstore.png"
+    },
+    {
+      "id": "4",
+      "name": "Stationery",
+      "category": "Library",
+      "averagePreparationTime": 10,
+      "openFrom": "08:00",
+      "openTo": "17:00",
+      "logoPath": "stationery.png"
+    },
+    {
+      "id": "5",
+      "name": "Printing Office",
+      "category": "Printing Service",
+      "averagePreparationTime": 10,
+      "openFrom": "00:00",
+      "openTo": "23:00",
+      "logoPath": "printing-office.png"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Chicken Sandwich",
+      "category": "Food",
+      "storeId": 1,
+      "imagePath": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500",
+      "price": 3.5,
+      "stock": 11,
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 0
+        },
+        {
+          "name": "Large",
+          "price": 1
+        }
+      ],
+      "extras": [
+        {
+          "name": "Extra Cheese",
+          "price": 0.5
+        },
+        {
+          "name": "Extra Chicken",
+          "price": 1
+        },
+        {
+          "name": "French Fries",
+          "price": 1
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Beef Burger",
+      "category": "Food",
+      "storeId": 1,
+      "imagePath": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500",
+      "price": 4.5,
+      "stock": 12,
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 0
+        },
+        {
+          "name": "Double",
+          "price": 1.5
+        }
+      ],
+      "extras": [
+        {
+          "name": "Extra Cheese",
+          "price": 0.5
+        },
+        {
+          "name": "Extra Patty",
+          "price": 1.5
+        },
+        {
+          "name": "French Fries",
+          "price": 1
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Club Sandwich",
+      "category": "Food",
+      "storeId": 1,
+      "imagePath": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=500",
+      "price": 4,
+      "stock": 10,
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 0
+        },
+        {
+          "name": "Large",
+          "price": 1
+        }
+      ],
+      "extras": [
+        {
+          "name": "Extra Cheese",
+          "price": 0.5
+        },
+        {
+          "name": "Extra Sauce",
+          "price": 0.25
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Margherita Pizza",
+      "category": "Food",
+      "storeId": 1,
+      "imagePath": "https://images.unsplash.com/photo-1579751626657-72bc17010498?w=500",
+      "price": 4,
+      "stock": 8,
+      "sizes": [
+        {
+          "name": "Small",
+          "price": 0
+        },
+        {
+          "name": "Medium",
+          "price": 2
+        }
+      ],
+      "extras": [
+        {
+          "name": "Extra Cheese",
+          "price": 0.75
+        },
+        {
+          "name": "Mushrooms",
+          "price": 0.5
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Caesar Salad",
+      "category": "Food",
+      "storeId": 1,
+      "imagePath": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500",
+      "price": 3.5,
+      "stock": 9,
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 0
+        },
+        {
+          "name": "Large",
+          "price": 1
+        }
+      ],
+      "extras": [
+        {
+          "name": "Extra Chicken",
+          "price": 1
+        },
+        {
+          "name": "Extra Dressing",
+          "price": 0.3
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "French Fries",
+      "category": "Snack",
+      "storeId": 1,
+      "imagePath": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500",
+      "price": 1.5,
+      "stock": 20,
+      "sizes": [
+        {
+          "name": "Small",
+          "price": 0
+        },
+        {
+          "name": "Large",
+          "price": 1
+        }
+      ],
+      "extras": [
+        {
+          "name": "Cheese Sauce",
+          "price": 0.5
+        },
+        {
+          "name": "Spicy Sauce",
+          "price": 0.25
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Fresh Orange Juice",
+      "category": "Beverages",
+      "storeId": 1,
+      "imagePath": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=500",
+      "price": 2,
+      "stock": 0,
+      "sizes": [
+        {
+          "name": "Regular",
+          "price": 0
+        },
+        {
+          "name": "Large",
+          "price": 1
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "8",
+      "name": "Espresso",
+      "category": "Beverages",
+      "storeId": 2,
+      "imagePath": "https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=500",
+      "price": 1.5,
+      "stock": 25,
+      "sizes": [],
+      "extras": [
+        {
+          "name": "Extra Shot",
+          "price": 0.5
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Cappuccino",
+      "category": "Beverages",
+      "storeId": 2,
+      "imagePath": "https://images.unsplash.com/photo-1534778101976-62847782c213?w=500",
+      "price": 2.5,
+      "stock": 20,
+      "sizes": [
+        {
+          "name": "Small",
+          "price": 0
+        },
+        {
+          "name": "Medium",
+          "price": 0.5
+        },
+        {
+          "name": "Large",
+          "price": 1
+        }
+      ],
+      "extras": [
+        {
+          "name": "Extra Shot",
+          "price": 0.5
+        },
+        {
+          "name": "Caramel Syrup",
+          "price": 0.4
+        },
+        {
+          "name": "Whipped Cream",
+          "price": 0.3
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Iced Coffee",
+      "category": "Beverages",
+      "storeId": 2,
+      "imagePath": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=500",
+      "price": 2.5,
+      "stock": 18,
+      "sizes": [
+        {
+          "name": "Small",
+          "price": 0
+        },
+        {
+          "name": "Medium",
+          "price": 0.5
+        },
+        {
+          "name": "Large",
+          "price": 1
+        }
+      ],
+      "extras": [
+        {
+          "name": "Extra Shot",
+          "price": 0.5
+        },
+        {
+          "name": "Caramel Syrup",
+          "price": 0.4
+        },
+        {
+          "name": "Vanilla Syrup",
+          "price": 0.4
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Hot Chocolate",
+      "category": "Beverages",
+      "storeId": 2,
+      "imagePath": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=500",
+      "price": 2.5,
+      "stock": 12,
+      "sizes": [
+        {
+          "name": "Small",
+          "price": 0
+        },
+        {
+          "name": "Medium",
+          "price": 0.5
+        },
+        {
+          "name": "Large",
+          "price": 1
+        }
+      ],
+      "extras": [
+        {
+          "name": "Whipped Cream",
+          "price": 0.3
+        },
+        {
+          "name": "Marshmallows",
+          "price": 0.4
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Chocolate Muffin",
+      "category": "Snack",
+      "storeId": 2,
+      "imagePath": "https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=500",
+      "price": 1.75,
+      "stock": 14,
+      "sizes": [],
+      "extras": []
+    },
+    {
+      "id": "13",
+      "name": "Butter Croissant",
+      "category": "Snack",
+      "storeId": 2,
+      "imagePath": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=500",
+      "price": 1.5,
+      "stock": 16,
+      "sizes": [],
+      "extras": [
+        {
+          "name": "Chocolate Filling",
+          "price": 0.5
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "name": "A4 Notebook",
+      "category": "Stationery",
+      "storeId": 3,
+      "imagePath": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=500",
+      "price": 2.5,
+      "stock": 30,
+      "sizes": [],
+      "extras": []
+    },
+    {
+      "id": "15",
+      "name": "A5 Notebook",
+      "category": "Stationery",
+      "storeId": 3,
+      "imagePath": "https://images.unsplash.com/photo-1517842645767-c639042777db?w=500",
+      "price": 1.75,
+      "stock": 25,
+      "sizes": [],
+      "extras": []
+    },
+    {
+      "id": "16",
+      "name": "Blue Ballpoint Pen",
+      "category": "Stationery",
+      "storeId": 3,
+      "imagePath": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=500",
+      "price": 0.5,
+      "stock": 50,
+      "sizes": [],
+      "extras": []
+    },
+    {
+      "id": "17",
+      "name": "Highlighter Set",
+      "category": "Stationery",
+      "storeId": 3,
+      "imagePath": "https://images.unsplash.com/photo-1453738773917-9c3eff1db985?w=500",
+      "price": 2,
+      "stock": 15,
+      "sizes": [],
+      "extras": []
+    },
+    {
+      "id": "18",
+      "name": "Scientific Calculator",
+      "category": "Stationery",
+      "storeId": 3,
+      "imagePath": "https://images.unsplash.com/photo-1587145820266-a5951ee6f620?w=500",
+      "price": 12,
+      "stock": 6,
+      "sizes": [],
+      "extras": []
+    },
+    {
+      "id": "19",
+      "name": "Graph Paper Notebook",
+      "category": "Stationery",
+      "storeId": 3,
+      "imagePath": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=500",
+      "price": 3,
+      "stock": 12,
+      "sizes": [],
+      "extras": []
+    },
+    {
+      "id": "26",
+      "name": "Pencil Set (HB, 6 pcs)",
+      "category": "Stationery",
+      "storeId": 4,
+      "imagePath": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=500",
+      "price": 1.5,
+      "stock": 40,
+      "sizes": [],
+      "extras": []
+    },
+    {
+      "id": "27",
+      "name": "Eraser",
+      "category": "Stationery",
+      "storeId": 4,
+      "imagePath": "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=500",
+      "price": 0.3,
+      "stock": 60,
+      "sizes": [],
+      "extras": []
+    },
+    {
+      "id": "28",
+      "name": "Pencil Sharpener",
+      "category": "Stationery",
+      "storeId": 4,
+      "imagePath": "https://images.unsplash.com/photo-1453738773917-9c3eff1db985?w=500",
+      "price": 0.4,
+      "stock": 50,
+      "sizes": [],
+      "extras": []
+    },
+    {
+      "id": "29",
+      "name": "Ruler 30 cm",
+      "category": "Stationery",
+      "storeId": 4,
+      "imagePath": "https://images.unsplash.com/photo-1509228468518-180dd4864904?w=500",
+      "price": 0.75,
+      "stock": 35,
+      "sizes": [],
+      "extras": []
+    },
+    {
+      "id": "30",
+      "name": "Permanent Marker",
+      "category": "Stationery",
+      "storeId": 4,
+      "imagePath": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=500",
+      "price": 0.8,
+      "stock": 30,
+      "sizes": [],
+      "extras": []
+    },
+    {
+      "id": "31",
+      "name": "Stapler",
+      "category": "Stationery",
+      "storeId": 4,
+      "imagePath": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=500",
+      "price": 3.5,
+      "stock": 15,
+      "sizes": [],
+      "extras": []
+    }
+  ],
+  "buildings": [
+    {
+      "id": "1",
+      "name": "A"
+    },
+    {
+      "id": "2",
+      "name": "B"
+    },
+    {
+      "id": "3",
+      "name": "C"
+    },
+    {
+      "id": "4",
+      "name": "D"
+    },
+    {
+      "id": "5",
+      "name": "G"
+    },
+    {
+      "id": "6",
+      "name": "H"
+    }
+  ],
+  "breakSlots": [
+    {
+      "id": "1",
+      "start": "09:45",
+      "end": "10:00"
+    },
+    {
+      "id": "2",
+      "start": "11:15",
+      "end": "11:30"
+    },
+    {
+      "id": "3",
+      "start": "12:45",
+      "end": "13:00"
+    },
+    {
+      "id": "4",
+      "start": "16:45",
+      "end": "17:00"
+    },
+    {
+      "id": "5",
+      "start": "19:45",
+      "end": "20:00"
+    },
+    {
+      "id": "6",
+      "start": "22:00",
+      "end": "23:00"
+    }
+  ],
+  "storeCategories": [
+    {
+      "id": "1",
+      "name": "Coffee Shop"
+    },
+    {
+      "id": "2",
+      "name": "Restaurant"
+    },
+    {
+      "id": "3",
+      "name": "Library"
+    },
+    {
+      "id": "4",
+      "name": "Printing Office"
+    }
+  ],
+  "productCategories": [
+    {
+      "id": "1",
+      "name": "Food"
+    },
+    {
+      "id": "2",
+      "name": "Beverages"
+    },
+    {
+      "id": "3",
+      "name": "Snack"
+    },
+    {
+      "id": "4",
+      "name": "Stationery"
+    },
+    {
+      "id": "5",
+      "name": "Printing"
+    }
+  ],
+  "couriers": [
+    {
+      "id": "1",
+      "name": "Ahmad Khalil"
+    },
+    {
+      "id": "2",
+      "name": "Mohammad Hassan"
+    },
+    {
+      "id": "3",
+      "name": "Ali Mansour"
+    },
+    {
+      "id": "4",
+      "name": "Karim Nader"
+    },
+    {
+      "id": "5",
+      "name": "Hussein Saliba"
+    },
+    {
+      "id": "6",
+      "name": "Ralph Khoury"
+    }
+  ],
+  "faculties": [
+    {
+      "id": "1",
+      "name": "Faculty of Engineering and Technology"
+    },
+    {
+      "id": "2",
+      "name": "Antonine School of Business"
+    },
+    {
+      "id": "3",
+      "name": "Faculty of Public Health"
+    },
+    {
+      "id": "4",
+      "name": "Faculty of Information and Communication"
+    },
+    {
+      "id": "5",
+      "name": "Faculty of Music and Musicology"
+    },
+    {
+      "id": "6",
+      "name": "Faculty of Sport Sciences"
+    },
+    {
+      "id": "7",
+      "name": "Faculty of Theology"
+    }
+  ],
+  "tableSequences": {
+    "stores": 5,
+    "products": 31
+  },
+  "$schema": "./node_modules/json-server/schema.json"
+}

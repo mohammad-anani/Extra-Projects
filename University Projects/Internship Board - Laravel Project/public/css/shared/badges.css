@@ -1,0 +1,44 @@
+/*
+ * Shared status badges.
+ * Both styles work:
+ *   <span class="badge badge-pending">        (new pages)
+ *   <span class="badge {{ $status }}">         (pages that already use .badge.pending)
+ * Needs theme/tokens.css loaded first.
+ */
+
+.badge {
+    display: inline-block;
+    align-self: end;
+    padding: 3px 12px;
+    border-radius: var(--radius-pill);
+    font-size: var(--font-size-sm);
+    font-weight: bold;
+    text-transform: capitalize;
+    white-space: nowrap;
+}
+
+.badge-open,
+.badge.open,
+.badge-accepted,
+.badge.accepted {
+    background: var(--color-success-bg);
+    color: var(--color-success);
+}
+
+.badge-pending,
+.badge.pending {
+    background: var(--color-warning-bg);
+    color: var(--color-warning);
+}
+
+.badge-rejected,
+.badge.rejected {
+    background: var(--color-danger-bg);
+    color: var(--color-danger);
+}
+
+.badge-closed,
+.badge.closed {
+    background: var(--color-neutral-bg);
+    color: var(--color-neutral);
+}

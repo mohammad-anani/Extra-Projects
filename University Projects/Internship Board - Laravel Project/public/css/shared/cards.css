@@ -1,0 +1,128 @@
+/*
+ * Shared cards and detail blocks.
+ * Needs theme/tokens.css loaded first.
+ */
+
+.card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-5);
+    box-shadow: var(--shadow-sm);
+}
+
+.card + .card {
+    /* margin-top: var(--space-4); */
+}
+
+.card-title {
+    margin: 0 0 var(--space-2);
+}
+
+.card p {
+    margin: 0 0 var(--space-3);
+}
+
+.card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    /* margin-top: var(--space-4); */
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.card-grid > .card {
+    display: flex;
+    flex-direction: column;
+    /* margin-top: 0; */
+    overflow-wrap: anywhere;
+}
+
+/* Keep the buttons at the bottom when cards in a row have different heights */
+.card-grid > .card .card-actions {
+    /* margin-top: auto; */
+    /* padding-top: var(--space-4); */
+}
+
+/* Bottom row of a card: info on the left, actions on the right */
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    /* margin-top: var(--space-4); */
+}
+
+.card-footer a {
+    color: var(--color-primary);
+}
+
+.card-footer .actions-row {
+    margin: 0;
+}
+
+/* Label / value list, one per line */
+.detail-list dt {
+    /* margin-top: var(--space-3); */
+    font-weight: bold;
+}
+
+.detail-list dd {
+    margin: var(--space-1) 0 0;
+}
+
+/* Label / value boxes in a grid (location, deadline, ...) */
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    /* margin: 28px 0; */
+    padding: 20px;
+    background: var(--color-surface-alt);
+    border-radius: var(--radius-md);
+}
+
+.detail-grid dt {
+    color: var(--color-text-muted);
+    font-size: 14px;
+}
+
+.detail-grid dd {
+    margin: var(--space-1) 0 0;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+/* Grey box for long text like a motivation letter or description */
+.text-block {
+    padding: var(--space-3);
+    background: var(--color-surface-alt);
+    border-radius: var(--radius-sm);
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+/* Light grey box for short info, like who reviewed an application */
+.info-box {
+    padding: var(--space-3) var(--space-4);
+    background: var(--color-surface-alt);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+}
+
+.info-box p {
+    margin: var(--space-1) 0;
+}
+
+@media (max-width: 650px) {
+    .card-grid,
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+}

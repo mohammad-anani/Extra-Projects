@@ -1,0 +1,83 @@
+/*
+ * Shared page helpers: page widths, page headers, muted text, subtitles, empty states.
+ * Needs theme/tokens.css loaded first.
+ */
+
+/* Page wrappers */
+.page {
+    max-width: var(--content-width);
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--space-4);
+}
+
+.page-narrow {
+    max-width: var(--narrow-width);
+    margin: 0 auto;
+}
+
+.page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+}
+
+.page-header h1 {
+    margin: 0;
+}
+
+/* Text helpers */
+.text-muted {
+    color: var(--color-text-muted);
+}
+
+/* Subtitle under a page title (used as .sub in several pages) */
+.sub,
+.page-subtitle {
+    margin: 0 0 20px;
+    color: var(--color-text-muted);
+}
+
+/* Empty states (used as .empty in several pages) */
+.empty,
+.empty-state {
+    padding: 40px var(--space-4);
+    text-align: center;
+    color: var(--color-text-muted);
+}
+
+/* "← Back to ..." link above a page */
+.back-link {
+    display: inline-block;
+    margin-bottom: var(--space-4);
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* Section heading with a line under it (Student, Internship, Review, ...) */
+.section-title {
+    margin: 28px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--color-border);
+    font-size: var(--font-size-h3);
+}
+
+/* Previous / page X of Y / Next */
+.pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+    margin-top: var(--space-5);
+}
+
+.pagination a {
+    color: var(--color-primary);
+}

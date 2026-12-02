@@ -1,0 +1,35 @@
+1. Everyone (Guest + Student + Admin)
+- View internship list
+  -- guest and student: Only open offers, no create button
+  -- admin: all offers, can create
+- Search internships by title or company
+- View internship details
+  -- guest: No closed offer page, No edit, No delete, No Open/Close button, No View Applications, No apply
+  -- student: No closed offer page, No edit, No delete, No Open/Close button, No View Applications, can apply ONCE(hide if applied)
+  -- admin: any offer page, can edit, delete, Open/Close, View Applications, can't apply
+- View external job offers
+  -- guest and student: No import button
+  -- admin: can import
+- Filter external jobs by keyword and region
+- Access public internships API (`/api/internships`)
+
+2. Guest only
+- Register
+- Login
+
+3. Authenticated users (Student + Admin)
+- Logout
+- Edit own profile
+
+4. Student only
+- Apply to open internships
+- View own applications with their status
+
+5. Admin only
+- Create internships
+- Edit internships
+- Delete internships
+- Open and close internships
+- Import external job offers
+- View applications received for each internship
+- Accept or reject applications

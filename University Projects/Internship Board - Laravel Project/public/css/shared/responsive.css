@@ -1,0 +1,260 @@
+/*
+ * Responsive rules for the whole app, in one place.
+ * Loaded last so it can adjust everything above it.
+ *
+ * Breakpoints:
+ *   900px  tablets: tighter navbar
+ *   768px  phones and small tablets: hamburger menu, stacked layouts, tables become cards
+ *   480px  small phones: smaller headings and spacing
+ */
+
+/* Tablets */
+@media (max-width: 900px) {
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+}
+
+/* Phones and small tablets */
+@media (max-width: 772px) {
+    :root {
+        --font-size-h1: 26px;
+        --font-size-h2: 21px;
+        --font-size-h3: 18px;
+    }
+
+    /* Navbar: logo + hamburger on one line, menu drops down under it */
+    .navbar {
+        padding: 0 16px;
+    }
+
+    .username {
+        max-width: none;
+    }
+
+    .navbar-content {
+        flex-wrap: wrap;
+        gap: 0;
+    }
+
+    .nav-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        flex-basis: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--space-3);
+        padding: var(--space-3) 0 var(--space-4);
+        border-top: 1px solid var(--color-border);
+    }
+
+    /* With JavaScript on, the menu starts closed and the button opens it.
+     Without JavaScript it simply stays open, so nothing is ever unreachable. */
+    .js .nav-menu {
+        display: none;
+    }
+
+    .js .nav-menu.is-open {
+        display: flex;
+    }
+
+    .nav-menu .nav-links {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        margin: 0;
+    }
+
+    .nav-links a {
+        padding: 12px 4px;
+        font-size: var(--font-size-base);
+        border-bottom: 1px solid var(--color-border);
+    }
+
+    .auth-links {
+        gap: var(--space-3);
+    }
+
+    .auth-links a {
+        flex: 1;
+        padding: 11px 14px;
+        text-align: center;
+        border: 1px solid var(--color-primary);
+        border-radius: var(--radius-sm);
+        font-size: var(--font-size-base);
+    }
+
+    /* Turn the hamburger into an X while open */
+    .nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(1) {
+        transform: translateY(6px) rotate(45deg);
+    }
+
+    .nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    .nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(3) {
+        transform: translateY(-6px) rotate(-45deg);
+    }
+
+    /* Page spacing */
+    .container {
+        margin: 20px 0;
+        padding: 0 16px;
+    }
+
+    .card {
+        padding: var(--space-4);
+    }
+
+    .form-card {
+        padding: 20px;
+    }
+
+    /* Page header: title on top, action button full width under it */
+    .page-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .page-header .btn {
+        width: 100%;
+    }
+
+    /* Buttons stack and fill the width, easier to tap */
+    .actions-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .actions-row .btn,
+    .actions-row .inline-form,
+    .actions-row .inline-form .btn,
+    .form-actions .btn,
+    .filter-bar .btn {
+        width: 100%;
+    }
+
+    .form-actions {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    .filter-bar .form-group {
+        flex-basis: 100%;
+    }
+
+    .filter-bar a {
+        width: 100%;
+        padding: 11px;
+        text-align: center;
+    }
+
+    .card-footer {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .card-footer .actions-row {
+        width: 100%;
+    }
+
+    /* Tables become one card per row. Each cell shows its column name from data-label. */
+    .table-container {
+        overflow: visible;
+        background: none;
+        border: none;
+    }
+
+    .table thead {
+        display: none;
+    }
+
+    .table,
+    .table tbody,
+    .table tr,
+    .table td {
+        display: block;
+        width: 100%;
+    }
+
+    .table tr {
+        margin-bottom: var(--space-3);
+        background: var(--color-surface);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-sm);
+    }
+
+    .table td {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: var(--space-4);
+        padding: 10px var(--space-4);
+        text-align: right;
+    }
+
+    .table td::before {
+        content: attr(data-label);
+        flex-shrink: 0;
+        max-width: 45%;
+        color: var(--color-text-muted);
+        font-size: var(--font-size-sm);
+        font-weight: bold;
+        text-align: left;
+        text-transform: uppercase;
+    }
+
+    .table tr td:last-child {
+        border-bottom: none;
+    }
+
+    .pagination {
+        justify-content: center;
+        text-align: center;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 28px 16px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+    :root {
+        --font-size-h1: 23px;
+        --font-size-h2: 19px;
+    }
+
+    .container {
+        padding: 0 12px;
+    }
+
+    .form-card {
+        padding: var(--space-4);
+    }
+
+    /* Long cells (motivation letter) read better under their label */
+    .table td {
+        flex-direction: column;
+        gap: var(--space-1);
+        text-align: left;
+    }
+
+    .table td::before {
+        max-width: none;
+    }
+}

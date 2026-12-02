@@ -1,0 +1,237 @@
+/*
+ * Base styles and the shared layout (navbar, main area, footer, flash messages).
+ * Needs tokens.css loaded first.
+ */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height);
+    background: var(--color-background);
+    color: var(--color-text);
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.25;
+    color: var(--color-text);
+}
+
+h1 {
+    font-size: var(--font-size-h1);
+}
+h2 {
+    font-size: var(--font-size-h2);
+}
+h3 {
+    font-size: var(--font-size-h3);
+}
+
+/* Navbar */
+.navbar {
+    background: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+    padding: 0 40px;
+}
+
+.navbar-content {
+    max-width: var(--container-width);
+    margin: auto;
+    min-height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: var(--color-primary);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: var(--color-text-primary);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color var(--transition);
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--color-primary);
+}
+
+.nav-links a.active {
+    font-weight: bold;
+}
+
+/* Wraps the page links and the login/register links.
+   On phones it becomes the dropdown opened by .nav-toggle (see shared/responsive.css). */
+.nav-menu {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    min-width: 0;
+}
+
+.nav-menu .nav-links {
+    margin: 0 auto;
+}
+
+/* Hamburger button, only shown on small screens */
+.nav-toggle {
+    display: none;
+    padding: 10px;
+    background: none;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+}
+
+.nav-toggle-bar {
+    display: block;
+    width: 22px;
+    height: 2px;
+    margin: 4px 0;
+    background: var(--color-text);
+    transition:
+        transform var(--transition),
+        opacity var(--transition);
+}
+
+.auth-links {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    white-space: nowrap;
+    min-width: 0;
+    flex-shrink: 1;
+}
+
+.auth-links .register-link {
+    background: var(--color-primary);
+    color: var(--color-text-inverse);
+    padding: 9px 14px;
+    border-radius: var(--radius-sm);
+}
+
+/* Main content */
+main {
+    flex: 1;
+}
+
+.container {
+    margin: 15px 0;
+    padding: 0 20px;
+}
+
+/* Flash messages */
+.alert {
+    padding: 13px 16px;
+    border-radius: var(--radius-sm);
+    margin-bottom: 20px;
+}
+
+.username {
+    color: var(--color-primary);
+    font-weight: bold;
+    min-width: 0;
+    overflow: hidden;
+    text-decoration: none;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+a.active.username {
+    text-decoration: underline;
+}
+
+.alert-success {
+    background: var(--color-success-bg);
+    color: var(--color-success);
+}
+
+.alert-error {
+    background: var(--color-danger-bg);
+    color: var(--color-danger);
+}
+
+.alert-validation,
+.alert-warning {
+    background: var(--color-warning-bg);
+    color: var(--color-warning);
+}
+
+/* Footer */
+.footer {
+    margin-top: 40px;
+    padding: 30px 6%;
+    background: var(--color-dark);
+    color: var(--color-text-inverse);
+}
+
+.footer-content {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.footer h3 {
+    margin: 0 0 10px;
+    font-size: var(--font-size-h3);
+    color: var(--color-text-inverse);
+}
+
+.footer p {
+    margin: 0;
+    color: #cbd5e1;
+    line-height: var(--line-height);
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-links a {
+    color: var(--color-text-inverse);
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #60a5fa;
+}
+
+.footer-bottom {
+    max-width: var(--container-width);
+    margin: 25px auto 0;
+    padding-top: 18px;
+    border-top: 1px solid #334155;
+    text-align: center;
+    font-size: var(--font-size-sm);
+}

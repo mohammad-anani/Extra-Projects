@@ -1,0 +1,82 @@
+/*
+ * Internship Board design tokens.
+ * Every color, size and radius used in the app should come from here.
+ * Use them as var(--name), for example: color: var(--color-primary);
+ */
+
+:root {
+    /* Brand */
+    --color-primary: #125eaa;
+    --color-primary-hover: #0d477f;
+    --color-primary-light: #e8f1fb;
+
+    /* Text */
+    --color-text: #172033;
+    --color-text-muted: #475569;
+    --color-text-light: #94a3b8;
+    --color-text-inverse: #ffffff;
+
+    /* Surfaces */
+    --color-background: #f7f8fa;
+    --color-surface: #ffffff;
+    --color-surface-alt: #f9fafb;
+    --color-dark: #172b42;
+
+    /* Borders */
+    --color-border: #e5e7eb;
+    --color-border-strong: #94a3b8;
+
+    /* Status: success (open, accepted) */
+    --color-success: #166534;
+    --color-success-bg: #dcfce7;
+
+    /* Status: warning (pending) */
+    --color-warning: #92400e;
+    --color-warning-bg: #fef3c7;
+
+    /* Status: danger (closed, rejected, errors, delete) */
+    --color-danger: #b91c1c;
+    --color-danger-hover: #991b1b;
+    --color-danger-bg: #fee2e2;
+
+    /* Status: neutral (closed offers, disabled) */
+    --color-neutral: #374151;
+    --color-neutral-bg: #e5e7eb;
+
+    /* Typography */
+    --font-family: Arial, Helvetica, sans-serif;
+    --font-size-sm: 13px;
+    --font-size-base: 16px;
+    --font-size-lg: 18px;
+    --font-size-h3: 20px;
+    --font-size-h2: 24px;
+    --font-size-h1: 30px;
+    --line-height: 1.6;
+
+    /* Spacing scale */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 24px;
+    --space-6: 32px;
+    --space-7: 48px;
+
+    /* Radius */
+    --radius-sm: 6px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-pill: 999px;
+
+    /* Shadow */
+    --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
+    --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+
+    /* Layout */
+    --container-width: 1200px;
+    --content-width: 1000px;
+    --narrow-width: 700px;
+
+    /* Motion */
+    --transition: 0.2s ease;
+}

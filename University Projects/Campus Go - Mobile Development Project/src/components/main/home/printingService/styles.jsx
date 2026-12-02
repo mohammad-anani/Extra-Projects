@@ -1,0 +1,260 @@
+import { StyleSheet } from "react-native";
+import { colors } from "../../../../colors";
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+  },
+  content: {
+    padding: 16,
+    paddingBottom: 30,
+  },
+  officeCard: {
+    backgroundColor: "#FFFFFF",
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: "#E5E5E5",
+    overflow: "hidden",
+    marginBottom: 20,
+  },
+  officeImage: {
+    height: 125,
+    backgroundColor: "#F7F8FA",
+    justifyContent: "flex-start",
+    alignItems: "flex-end",
+    padding: 12,
+  },
+  officeImageStyle: {
+    width: "100%",
+  },
+  statusBadge: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 6,
+    paddingHorizontal: 10,
+    paddingVertical: 6,
+    borderRadius: 20,
+  },
+  openBadge: {
+    backgroundColor: "#E8F5ED",
+  },
+  closedBadge: {
+    backgroundColor: "#FCECEC",
+  },
+  statusDot: {
+    width: 7,
+    height: 7,
+    borderRadius: 4,
+  },
+  statusText: {
+    fontSize: 11,
+    fontWeight: "700",
+  },
+  officeInfo: {
+    padding: 14,
+    gap: 4,
+  },
+  officeName: {
+    fontSize: 17,
+    fontWeight: "700",
+    color: "#222222",
+  },
+  officeCategory: {
+    fontSize: 12,
+    color: "#777777",
+  },
+  preparationTime: {
+    fontSize: 12,
+    color: colors.mainColor,
+    marginTop: 3,
+  },
+  screenTitle: {
+    fontSize: 22,
+    fontWeight: "700",
+    color: "#222222",
+    marginBottom: 5,
+  },
+  subtitle: {
+    fontSize: 13,
+    color: "#777777",
+    lineHeight: 19,
+    marginBottom: 17,
+  },
+  card: {
+    backgroundColor: "#FFFFFF",
+    borderWidth: 1,
+    borderColor: "#E5E5E5",
+    borderRadius: 12,
+    padding: 16,
+    marginBottom: 14,
+  },
+  sectionTitle: {
+    fontSize: 16,
+    fontWeight: "700",
+    color: "#222222",
+    marginBottom: 16,
+  },
+  label: {
+    fontSize: 12,
+    fontWeight: "600",
+    color: "#555555",
+    marginBottom: 7,
+  },
+  uploadRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 9,
+  },
+  documentInput: {
+    flex: 1,
+    height: 46,
+    borderWidth: 1,
+    borderColor: "#DDDDDD",
+    borderRadius: 8,
+    paddingHorizontal: 11,
+    backgroundColor: "#FFFFFF",
+    color: "#222222",
+    fontSize: 13,
+  },
+  uploadButton: {
+    height: 46,
+    paddingHorizontal: 14,
+    backgroundColor: colors.mainColor,
+    borderRadius: 8,
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: 6,
+  },
+  uploadButtonText: {
+    color: "#FFFFFF",
+    fontSize: 13,
+    fontWeight: "600",
+  },
+  helperText: {
+    fontSize: 11,
+    color: "#888888",
+    marginTop: 8,
+  },
+  error: {
+    color: "#D93636",
+    fontSize: 12,
+    marginTop: 6,
+  },
+  uploadedDocument: {
+    flexDirection: "row",
+    alignItems: "center",
+    backgroundColor: "#F4F7FB",
+    borderWidth: 1,
+    borderColor: "#DFE8F3",
+    borderRadius: 9,
+    padding: 11,
+    marginTop: 14,
+    gap: 10,
+  },
+  fileIcon: {
+    width: 38,
+    height: 38,
+    borderRadius: 8,
+    backgroundColor: "#E4EDF8",
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  fileInfo: {
+    flex: 1,
+    gap: 4,
+  },
+  fileName: {
+    fontSize: 13,
+    fontWeight: "600",
+    color: "#222222",
+  },
+  fileSize: {
+    fontSize: 11,
+    color: "#888888",
+  },
+  removeButton: {
+    padding: 7,
+  },
+  field: {
+    marginBottom: 15,
+  },
+  input: {
+    height: 45,
+    borderWidth: 1,
+    borderColor: "#DDDDDD",
+    borderRadius: 8,
+    paddingHorizontal: 11,
+    backgroundColor: "#FFFFFF",
+    color: "#222222",
+    fontSize: 14,
+  },
+  pickerContainer: {
+    borderWidth: 1,
+    borderColor: "#DDDDDD",
+    borderRadius: 8,
+    overflow: "hidden",
+    backgroundColor: "#FFFFFF",
+  },
+  priceCard: {
+    backgroundColor: "#FFFFFF",
+    borderWidth: 1,
+    borderColor: "#E5E5E5",
+    borderRadius: 12,
+    padding: 16,
+    marginBottom: 16,
+  },
+  priceRow: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    marginBottom: 12,
+  },
+  priceLabel: {
+    fontSize: 13,
+    color: "#777777",
+  },
+  priceValue: {
+    fontSize: 13,
+    fontWeight: "600",
+    color: "#333333",
+  },
+  priceDivider: {
+    height: 1,
+    backgroundColor: "#EEEEEE",
+    marginVertical: 5,
+  },
+  totalRow: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+    marginTop: 7,
+  },
+  totalLabel: {
+    fontSize: 15,
+    fontWeight: "700",
+    color: "#222222",
+  },
+  totalPrice: {
+    fontSize: 21,
+    fontWeight: "700",
+    color: colors.mainColor,
+  },
+  submitButton: {
+    backgroundColor: colors.mainColor,
+    height: 49,
+    borderRadius: 9,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  disabledButton: {
+    backgroundColor: "#A5A5A5",
+  },
+  submitButtonText: {
+    color: "#FFFFFF",
+    fontSize: 14,
+    fontWeight: "700",
+  },
+  addedButton: {
+    backgroundColor: "#269653",
+  },
+});
